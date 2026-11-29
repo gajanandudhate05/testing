@@ -19,6 +19,35 @@ def insert(root, value):
 
     return root
 
+def search(root, value):
+    if (root == None):
+        print("element not found",end="\n")
+        return
+    if (root.data == value):
+        print("element found",end="\n")
+        return
+    if(root.data>value):
+        search(root.left,value)
+    else:
+        search(root.right,value)
+    return root
+
+def delete(root,value):
+    if(root==None):
+        return root
+    if(root.data>value):
+        delete (root.left,value)
+    if(root.data<value):
+        delete(root.right,value)
+    else:
+        if(root.left==None):
+            return root.right
+        if(root.right==None):
+            return root.left
+        else:
+            succ=get_successor(root)
+            root.data=succ.data
+            delete(succ,succ.data)
 
 def inorder(root):
     if root is not None:
@@ -42,3 +71,9 @@ root = insert(root, 35)
 # Display BST
 print("Inorder traversal:")
 inorder(root)
+
+delete(root,40)
+print("\n")
+inorder(root)
+search(root,18)
+search(root,100)
