@@ -32,33 +32,45 @@
 
 
 
-#create a object and display
+# #create a object and display
 
-class student:
-    def __init__(self,name,age,course):
-        self.name = name
-        self.age = age
-        self.course = course
+# class student:
+#     def __init__(self,name,age,course):
+#         self.name = name
+#         self.age = age
+#         self.course = course
 
-    def display(self):
-        print("Name:",self.name)
-        print("age:",self.age)
-        print("course:",self.course)
+#     def display(self):
+#         print("Name:",self.name)
+#         print("age:",self.age)
+#         print("course:",self.course)
 
-#create a object
-s1=student("gajanan",22,"MCA")
+# #create a object
+# s1=student("gajanan",22,"MCA")
 
-#display data
-s1.display()
+# #display data
+# s1.display()
 
 
 
 #exception handling 
+class Division(Exception):
+    pass
 try:
-    a=10
-    b=5
+    print("program Started")
+    a=int(input("enter a first number"))
+    b=int(input("enter a second number"))
+    if b % 2 != 0:
+        raise Division("Cannot divide by odd number")
     result=a/b
-except:
-    print("something went wrong")
-print(result)
-print("program completed")
+except Division as e:
+    print("Error:", e)
+    
+except ZeroDivisionError as e:
+    print("Error",e)
+else:
+    print("a",a)
+        # b=2
+    print("result",result)
+finally:
+    print("program completed")
