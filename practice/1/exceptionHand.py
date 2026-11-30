@@ -121,24 +121,25 @@
 #multithreading with time delay
 
 
-import threading
-import time
-def download():
-    print("Download started")
-    time.sleep(2)
-    print("Download completed")
-def music():
-    print("music started")
-    time.sleep(2)
-    print("music completed")
+# import threading
+# import time
+# def download():
+#     print("Download started")
+#     time.sleep(2)
+#     print("Download completed")
+# def music():
+#     print("music started")
+#     time.sleep(2)
+#     print("music completed")
 
-t1=threading.Thread(target=download)  #create a thread and tell the thread which function it should execute
-t2=threading.Thread(target=music)
+# t1=threading.Thread(target=download)  #create a thread and tell the thread which function it should execute
+# t2=threading.Thread(target=music)
 
-t1.start()
-t2.start()
+# t1.start()
+# t2.start()
 
-t1.join()
-t2.join()
+# t1.join()
+# t2.join()
 
-print("all tasks finished")
+# print("all tasks finished")
+
