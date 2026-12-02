@@ -54,23 +54,26 @@
 
 
 #exception handling 
-class Division(Exception):
-    pass
-try:
-    print("program Started")
-    a=int(input("enter a first number"))
-    b=int(input("enter a second number"))
-    if b % 2 != 0:
-        raise Division("Cannot divide by odd number")
-    result=a/b
-except Division as e:
-    print("Error:", e)
+# class Division(Exception):
+#     pass
+# try:
+#     print("program Started")
+#     a=int(input("enter a first number"))
+#     b=int(input("enter a second number"))
+#     if b % 2 != 0:
+#         raise Division("Cannot divide by odd number")
+#     result=a/b
+# except Division as e:
+#     print("Error:", e)
     
-except ZeroDivisionError as e:
-    print("Error",e)
-else:
-    print("a",a)
-        # b=2
-    print("result",result)
-finally:
-    print("program completed")
+# except ZeroDivisionError as e:
+#     print("Error",e)
+# else:
+#     print("a",a)
+#         # b=2
+#     print("result",result)
+# finally:
+#     print("program completed")
+
+class product:
+    def __init__(self,pid,pname,pqualiy):

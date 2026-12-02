@@ -95,7 +95,7 @@
 #         print("Salary:", self._Employee__salary)
 
 
-# multithreading  
+# multithreading
 
 
 # import threading
