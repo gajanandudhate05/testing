@@ -1,0 +1,18 @@
+import numpy as np
+
+# 5 points with (x, y) coordinates -> shape (5, 2)
+points = np.array([
+    [5, 8],
+    [7, 1],
+    [8, 6],
+    [2, 3],
+    [9, 8]
+])
+
+# Reshape to (5, 1, 2) and (1, 5, 2) to trigger 3D broadcasting -> (5, 5, 2)
+diff = points[:, np.newaxis, :] - points[np.newaxis, :, :]
+
+# Compute Euclidean distance along the coordinate axis -> shape (5, 5)
+dist_matrix = np.sqrt(np.sum(diff ** 2, axis=-1))
+
+print("Pairwise Distance Matrix:\n", np.round(dist_matrix, 2))~
